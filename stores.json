@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Everfresh",
+    "latitude": -24.866457,
+    "longitude": 152.353371
+  },
+  {
+    "name": "ALDI Maryborough",
+    "latitude": -24.8709412,
+    "longitude": 152.3471877
+  },
+  {
+    "name": "Coles Kensington",
+    "latitude": -24.89074867925214,
+    "longitude": 152.32039559066783
+  },
+  {
+    "name": "Olsens",
+    "latitude": -24.8791499,
+    "longitude": 152.35514
+  },
+  {
+    "name": "Woolies Kepnock",
+    "latitude": -24.8700795,
+    "longitude": 152.3805726
+  },
+  {
+    "name": "Woolies Bargara",
+    "latitude": -24.817668162106905,
+    "longitude": 152.4557832983386
+  },
+  {
+    "name": "ALDI Bargara",
+    "latitude": -24.81786152838556,
+    "longitude": 152.4551711829991
+  }
+]
